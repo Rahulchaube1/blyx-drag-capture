@@ -1,0 +1,27 @@
+{
+  "drag_capture_start": {
+    "prefix": "drag_capture_start",
+    "body": "drag_capture_start()",
+    "description": "Drag Capture \u00b7 Keep pointer capture with its originating pointer during drag, cancel and drop."
+  },
+  "drag_capture_step": {
+    "prefix": "drag_capture_step",
+    "body": "drag_capture_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Drag Capture \u00b7 Keep pointer capture with its originating pointer during drag, cancel and drop."
+  },
+  "drag_capture_command": {
+    "prefix": "drag_capture_command",
+    "body": "drag_capture_command(${1:snapshot})",
+    "description": "Drag Capture \u00b7 Keep pointer capture with its originating pointer during drag, cancel and drop."
+  },
+  "drag_capture_replay": {
+    "prefix": "drag_capture_replay",
+    "body": "drag_capture_replay(${1:events}, ${2:values})",
+    "description": "Drag Capture \u00b7 Keep pointer capture with its originating pointer during drag, cancel and drop."
+  },
+  "Import drag_capture": {
+    "prefix": "use_drag_capture",
+    "body": "use vendor::drag_capture::drag_capture;",
+    "description": "Import the installed Drag Capture module"
+  }
+}

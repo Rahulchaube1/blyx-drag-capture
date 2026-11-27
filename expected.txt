@@ -1,0 +1,4 @@
+capture_pointer
+reject
+preview_position
+commit_drop

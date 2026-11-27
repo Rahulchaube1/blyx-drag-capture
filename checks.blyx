@@ -1,0 +1,30 @@
+use std::cli;
+use vendor::drag_capture::drag_capture;
+
+fn main() {
+    let mut state = drag_capture_start();
+    state = drag_capture_step(state, "down", 2.0);
+    println!(drag_capture_command(state));
+    state = drag_capture_step(state, "move", 3.0);
+    println!(drag_capture_command(state));
+    state = drag_capture_step(state, "move", 2.0);
+    println!(drag_capture_command(state));
+    state = drag_capture_step(state, "up", 2.0);
+    println!(drag_capture_command(state));
+    println!(len(drag_capture_step([], "bad", 0.0)));
+    println!(drag_capture_command(drag_capture_step(drag_capture_start(), "unrecognized", 0.0)));
+    println!(len(drag_capture_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "down");
+    events = args_push(events, "move");
+    events = args_push(events, "up");
+    println!(drag_capture_command(drag_capture_replay(events, [2, 2, 2])));
+    let branch_0 = drag_capture_step([0, 0, 0], "down", 0.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 0.0 && drag_capture_command(branch_0) == "capture_pointer");
+    let branch_1 = drag_capture_step([1, 0, 0], "move", 0.0);
+    println!(at(branch_1, 0) == 1.0 && at(branch_1, 1) == 0.0 && drag_capture_command(branch_1) == "preview_position");
+    let branch_2 = drag_capture_step([1, 0, 0], "up", 0.0);
+    println!(at(branch_2, 0) == 0.0 && at(branch_2, 1) == 0.0 && drag_capture_command(branch_2) == "commit_drop");
+    let branch_3 = drag_capture_step([1, 0, 0], "cancel", 0.0);
+    println!(at(branch_3, 0) == 0.0 && at(branch_3, 1) == 0.0 && drag_capture_command(branch_3) == "release_capture");
+}

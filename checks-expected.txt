@@ -1,0 +1,12 @@
+capture_pointer
+reject
+preview_position
+commit_drop
+0
+reject
+0
+commit_drop
+true
+true
+true
+true
