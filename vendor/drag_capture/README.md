@@ -2,7 +2,9 @@
 
 Keep pointer capture with its originating pointer during drag, cancel and drop.
 
-Interactive software, games and device clients · framework · 0.1.1
+Interactive software, games and device clients · framework · 0.1.2
+
+Framework bird: Burrowing owl.
 
 ## Drive the workflow
 
@@ -30,10 +32,10 @@ blyxc native-run main.blyx -- down 2 move 2 up 2
 ## Try the published project
 
 ```sh
-nest demo drag_capture@0.1.1
+nest demo drag_capture@0.1.2
 blyxc native-run drag_capture-demo/main.blyx
 ```
 
-Install with `nest add drag_capture@0.1.1` and import `vendor::drag_capture::drag_capture`.
+Install with `nest add drag_capture@0.1.2` and import `vendor::drag_capture::drag_capture`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)

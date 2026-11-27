@@ -1,10 +1,12 @@
 # Drag Capture
 
-![Package logo](https://github.com/Rahulchaube1/blyx-drag-capture/raw/v0.1.1/editor/icon.png)
+![Burrowing owl](https://github.com/Rahulchaube1/blyx-drag-capture/raw/v0.1.2/editor/icon.png)
 
 Keep pointer capture with its originating pointer during drag, cancel and drop.
 
-Interactive software, games and device clients · framework · 0.1.1
+Interactive software, games and device clients · framework · 0.1.2
+
+Framework bird: Burrowing owl.
 
 ## Drive the workflow
 
@@ -36,11 +38,11 @@ Run `blyxc native-run main.blyx` to reproduce `expected.txt`. Run `blyxc native-
 ## Try the published project
 
 ```sh
-nest demo drag_capture@0.1.1
+nest demo drag_capture@0.1.2
 blyxc native-run drag_capture-demo/main.blyx
 ```
 
-Install with `nest add drag_capture@0.1.1` and import `vendor::drag_capture::drag_capture`.
+Install with `nest add drag_capture@0.1.2` and import `vendor::drag_capture::drag_capture`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
 

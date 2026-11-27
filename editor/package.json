@@ -2,7 +2,7 @@
   "name": "blyx-drag-capture",
   "displayName": "Drag Capture for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Keep pointer capture with its originating pointer during drag, cancel and drop.",
   "license": "MIT",
   "engines": {
