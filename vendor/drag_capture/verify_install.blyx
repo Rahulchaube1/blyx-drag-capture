@@ -1,0 +1,14 @@
+use std::cli;
+use std::text;
+use verification;
+
+fn main() {
+    let failed = drag_capture_verify_install();
+    if failed != 0 {
+        stderr_line("drag_capture: installation check failed");
+        stderr_line(int_text(failed));
+        stderr_line(drag_capture_check_name(failed));
+        process_exit(1);
+    }
+    println!("drag_capture: installation checks passed");
+}
